@@ -31,6 +31,12 @@ formulaires:
   3:
   - {code: S03-1, titre: "Quiz · Une page web en une conversation", url: "https://docs.google.com/forms/d/e/1FAIpQLSeVt7T3Wi0jPp_s7iREC5cDuWuTrRxTbOONsDaGP9mHftJvVw/viewform"}
   - {code: S03-2, titre: "Quiz · Vérifier : erreurs, sources, limites", url: "https://docs.google.com/forms/d/e/1FAIpQLSeolyOhEenZ9vSl8s9eq9U3nuPJczLNwZav-CfXLcMrl4pv_Q/viewform"}
+  4:
+  - {code: S04-1, titre: "Quiz · Construire sa bibliothèque de prompts", url: "https://docs.google.com/forms/d/e/1FAIpQLScgZrMWo8xM04AU9_6Irqy6pdPL16PEXTdnUDc46JrzOTyq1Q/viewform"}
+  - {code: S04-2, titre: "Quiz · Protéger les données, respecter les droits", url: "https://docs.google.com/forms/d/e/1FAIpQLSfY2Xk2OZoPNYbqZ-Lyiy-3ZFfggzxAa1Rp7GgbD2NriVEDxg/viewform"}
+  6:
+  - {code: S06-1, titre: "Quiz · Flyer et affiche", url: "https://docs.google.com/forms/d/e/1FAIpQLScq1TbqpLiTKMw6q4vX1n68E88sNHcvvXuvyG5hBdUuZNsBwQ/viewform"}
+  - {code: S06-2, titre: "Quiz · Instructions et connaissances du projet", url: "https://docs.google.com/forms/d/e/1FAIpQLSdoGWuWW-v4pLmynPmp1A_8hxLN2DdX09HmO2Wtql-xTyKoZA/viewform"}
 programme:
   code: A00-00
   nom_drive: "Programme et calendrier · OKOHO Parcours Claude Pro · Cohorte 1"
