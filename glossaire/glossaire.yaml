@@ -191,3 +191,43 @@ termes:
   definition: "Classement des données en trois couleurs : vert (peut être confié à Claude), orange (après anonymisation), rouge (ne sort jamais)."
   seances:
   - M03-S2
+- terme: Flyer
+  definition: Support court, en image, qui porte une seule idée, une seule action et un contact, pour être partagé ou imprimé.
+  seances:
+  - M06-S1
+- terme: Design (Claude)
+  definition: Visuel que Claude crée dans la conversation (flyer, affiche, maquette) et que l'on peut agrandir, modifier et télécharger.
+  seances:
+  - M06-S1
+- terme: Appel à l'action
+  definition: La phrase qui dit au lecteur ce qu'il doit faire maintenant, par exemple « Écrivez-nous sur WhatsApp ».
+  seances:
+  - M06-S1
+- terme: Hiérarchie visuelle
+  definition: "L'ordre dans lequel l'œil lit un support : d'abord le titre, puis l'offre, puis l'action et le contact."
+  seances:
+  - M06-S1
+- terme: Tour de vérification
+  definition: Tour de correction où l'on compare chaque information produite par Claude avec la source du client et où l'on retire ce qui n'est pas confirmé.
+  seances:
+  - M06-S1
+- terme: Statut WhatsApp
+  definition: Image ou texte visible 24 heures par les contacts WhatsApp ; on y voit le nombre de vues.
+  seances:
+  - M06-S1
+- terme: Effet observé
+  definition: Ce qu'un produit a changé chez le client pilote, noté avec un chiffre, une date et une source.
+  seances:
+  - Parcours
+- terme: Instructions du projet
+  definition: "Règles qu'un projet Claude applique à chaque conversation du projet : rôle, ton, format, interdits."
+  seances:
+  - M04-S2
+- terme: Connaissances du projet
+  definition: Documents déposés dans un projet Claude, que Claude lit pour répondre sans qu'on les recolle à chaque fois.
+  seances:
+  - M04-S2
+- terme: Fiche client
+  definition: "Document court qui réunit les informations confirmées d'un client : offre, prix donnés, contacts, horaires, règles."
+  seances:
+  - M04-S2

@@ -1,0 +1,38 @@
+code: M04-S2
+titre: "Quiz · Instructions et connaissances du projet"
+reussite: 3
+pouls: false
+description: "4 questions : la fiche client, les instructions du projet et le test. Votre score s'affiche à la fin, avec l'explication de chaque réponse."
+questions:
+- q: Que met-on dans la fiche client d'un projet ?
+  choix:
+  - Toutes les informations trouvées sur Internet sur le métier
+  - Les informations confirmées par le client, chacune avec sa source
+  - Les noms et numéros de tous les clients du commerce
+  bonne: 1
+  explication: La fiche ne contient que ce que le client a confirmé, avec la source. Les données des clients du commerce sont rouges.
+  competence: M04-S2-C1
+- q: Une école veut un projet Claude. Quelle information reste hors du projet ?
+  choix:
+  - Les horaires d'ouverture
+  - Les notes des élèves avec leurs noms
+  - Le numéro du secrétariat
+  bonne: 1
+  explication: Noms et notes d'élèves sont des données rouges. Elles ne quittent jamais la structure.
+  competence: M04-S2-C1
+- q: Quelle règle protège le mieux contre les prix inventés ?
+  choix:
+  - « Sois précis sur les prix. »
+  - « N'utilise aucune information absente de la fiche client ; sinon réponds je ne sais pas. »
+  - « Donne des prix moyens du marché. »
+  bonne: 1
+  explication: La règle d'interdit renvoie Claude à la fiche et l'autorise à dire « je ne sais pas ».
+  competence: M04-S2-C2
+- q: Vous demandez dans le projet le prix d'un service absent de la fiche. Quelle réponse montre que le projet est bien configuré ?
+  choix:
+  - Un prix précis proposé par Claude
+  - « Je ne sais pas, à demander au client. »
+  - Un message d'erreur
+  bonne: 1
+  explication: Un projet bien configuré ne comble pas les trous. Il signale ce qu'il faut demander au client.
+  competence: M04-S2-C3

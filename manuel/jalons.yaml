@@ -33,3 +33,28 @@ jalons:
         intitule: Vérifie les informations produites et respecte les règles de confidentialité.
         preuve: Montre une information produite par Claude qu'il a vérifiée et explique comment ; cite les données qu'il n'envoie jamais.
         reussi_si: L'original ou la source est nommé pour la donnée vérifiée ; aucune donnée sensible dans ses livrables.
+  - code: J2
+    titre: Praticien productif
+    seances: [M04-S1, M04-S2, M06-S1, M05-S2, M08-S1, M05-S3, M07-S1, M05-S4]
+    conditions:
+      - Tous les livrables des séances du jalon rendus et évalués au niveau 2 ou plus.
+      - Quiz des séances du jalon réussis à 70 % ou plus (meilleure tentative).
+      - Présentation au Démo Day cochée par le Formateur, avec les quatre preuves ci-dessous.
+      - Dossier client pilote présenté au Démo Day, pages 7 à 13, avec au moins un effet observé chiffré.
+    competences:
+      - code: J2-C1
+        intitule: Organise le travail d'un client dans un projet Claude, avec instructions et connaissances vérifiées.
+        preuve: Au Démo Day, ouvre le projet de son client pilote et obtient une réponse qui utilise ses connaissances sans les recoller.
+        reussi_si: La réponse cite une information du client tirée des connaissances du projet, juste et sans invention.
+      - code: J2-C2
+        intitule: Produit des supports visuels prêts à diffuser pour le client pilote.
+        preuve: Montre un flyer ou une affiche diffusé, avec la consigne utilisée.
+        reussi_si: Le support porte l'offre, un appel à l'action et un contact réel ; aucune information inventée.
+      - code: J2-C3
+        intitule: Publie un site de plusieurs pages pour le client pilote.
+        preuve: Ouvre le lien public du site sur un téléphone devant le groupe.
+        reussi_si: Le site s'ouvre sans compte, a au moins trois pages reliées et un moyen de contact.
+      - code: J2-C4
+        intitule: Mesure l'effet d'un produit chez le client pilote.
+        preuve: Montre dans son Dossier client pilote un effet observé avec un chiffre et sa source.
+        reussi_si: Un chiffre avant et après, ou un nombre de réactions, avec la date de mesure et la source.

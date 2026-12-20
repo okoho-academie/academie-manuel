@@ -1,0 +1,27 @@
+:root{--blue:#2C5697;--deep:#0E4A7B;--light:#6B9CD1;--tint:#FFF4E8;--orange:#FFA142;--otext:#A85200;--ink:#333333;--muted:#55606E;--bg:#F5F5F5;--white:#FBFBF8}
+section{padding:128px 128px 160px;background:var(--white);color:var(--ink);font-family:'Open Sans',Arial,sans-serif;box-sizing:border-box;display:flex;flex-direction:column;gap:40px}
+section.deep{background:var(--deep);color:#FBFBF8}
+section.soft{background:var(--bg)}
+h1,h2,h3{font-family:'Montserrat',Arial,sans-serif;margin:0}
+h1{font-size:96px;font-weight:800;line-height:1.05}
+h2{font-size:64px;font-weight:700;color:var(--blue);line-height:1.1}
+.deep h1,.deep h2{color:#FBFBF8}
+h3{font-size:36px;font-weight:700;color:var(--blue)}
+p,li{font-size:32px;line-height:1.45;margin:0}
+.eyebrow{font-family:'Montserrat',Arial,sans-serif;font-size:24px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--otext);margin:0}
+.deep .eyebrow{color:var(--orange)}
+.lead{font-size:40px;color:var(--muted)}
+.deep .lead{color:#D6E2F0}
+.prompt{background:var(--tint);border-left:6px solid var(--orange);padding:32px 40px;font-size:28px;line-height:1.5;font-family:'Open Sans',Arial,sans-serif}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:32px}
+.card{background:var(--tint);padding:40px;border:1px solid #F0DCC4;display:flex;flex-direction:column;gap:16px}
+.card p{font-size:28px}
+.big{font-family:'Montserrat',Arial,sans-serif;font-size:72px;font-weight:800;color:var(--blue);margin:0}
+table{border-collapse:collapse;width:100%}
+th{background:var(--deep);color:#FBFBF8;font-family:'Montserrat',Arial,sans-serif;font-size:26px;text-align:left;padding:20px 24px}
+td{font-size:26px;padding:20px 24px;border-bottom:1px solid #DDE3EA;vertical-align:top}
+tr:nth-child(even) td{background:var(--bg)}
+.foot{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:var(--muted);margin:0}
+.deep .foot{color:#B9CBE0}
+.proof{display:inline-block;background:var(--orange);color:#333333;font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:26px;padding:8px 20px;align-self:flex-start}

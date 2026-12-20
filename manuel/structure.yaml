@@ -113,8 +113,8 @@ parties:
     seances:
     - code: M06-S1
       titre: Flyer et affiche
-      livrable: Flyer prêt à imprimer
-      outil: Claude Design
+      livrable: Flyer diffusé et effet noté
+      outil: Claude Chat (design)
       appareil: smartphone
     - code: M06-S2
       titre: L'identité visuelle d'un client

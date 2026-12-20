@@ -1,0 +1,46 @@
+code: M06-S1
+titre: "Quiz · Flyer et affiche"
+reussite: 4
+pouls: true
+description: "5 questions, à faire pendant la séance : créer un flyer qui porte une idée et une action, le corriger en deux tours, le diffuser et mesurer l'effet. Votre score s'affiche à la fin, avec l'explication de chaque réponse."
+questions:
+- q: Une boutique de quartier veut un flyer pour faire connaître son service de livraison. Que met-on en premier dans la consigne ?
+  choix:
+  - La liste complète des produits et des prix
+  - Le public, le message principal et l'action attendue
+  - Les couleurs préférées de la gérante
+  bonne: 1
+  explication: Un flyer porte une seule idée et une seule action. Le public, le message et l'action disent à Claude ce que le flyer doit obtenir.
+  competence: M06-S1-C1
+- q: Quel flyer a le plus de chances de faire réagir ?
+  choix:
+  - Un flyer avec dix informations et trois numéros
+  - Un flyer avec un grand titre, trois éléments courts, une action et un numéro lisible
+  - Un flyer avec une belle image et sans contact
+  bonne: 1
+  explication: On lit un flyer en trois secondes. Une idée, une action, un contact lisible.
+  competence: M06-S1-C1
+- q: Le flyer d'un centre de santé affiche « Consultation à 2 000 francs ». Le centre ne vous a jamais donné ce prix. Que faites-vous ?
+  choix:
+  - Vous le gardez, il semble raisonnable
+  - Vous faites un tour de vérification et retirez le prix, ou vous le demandez au centre
+  - Vous demandez à Claude de confirmer le prix
+  bonne: 1
+  explication: Seules les informations du client restent. Claude peut inventer un prix ; seul le client peut le confirmer.
+  competence: M06-S1-C2
+- q: Quelle consigne de correction est la meilleure ?
+  choix:
+  - « Améliore le flyer. »
+  - « Modifie seulement deux choses, le titre en six mots et le numéro plus grand. Ne change rien d'autre. »
+  - « Recommence avec un autre style. »
+  bonne: 1
+  explication: Un tour ciblé nomme ce qui change et ce qui reste. Le flyer s'améliore sans perdre ce qui était bon.
+  competence: M06-S1-C2
+- q: Votre flyer est publié dans votre statut WhatsApp le lundi. Que notez-vous dans le Dossier client pilote le mercredi ?
+  choix:
+  - « Le flyer était beau. »
+  - Le nombre de vues, de messages et de commandes, avec la date
+  - Rien, le client verra bien
+  bonne: 1
+  explication: L'effet observé se note avec un chiffre, une date et une source. C'est ce chiffre qui convainc un client.
+  competence: M06-S1-C3

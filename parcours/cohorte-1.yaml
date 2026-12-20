@@ -41,7 +41,7 @@ cycles:
   4: "J'automatise et je construis"
   5: "Nous livrons"
 pauses:
-  - {apres: 7, dates: ["2026-12-26", "2027-01-02"], note: "Pas de séance. Révision avec NotebookLM"}
+  - {apres: 7, dates: ["2026-12-27", "2027-01-03"], note: "Pas de séance. Révision avec NotebookLM"}
   - {apres: 18, dates: ["2027-03-27"], note: "Pas de séance"}
 semaines:
   - {n: 0, date: "2026-10-31", titre: "Séance de lancement", items: [{type: Guide, code: A00-01}, {type: À remplir, code: A00-02}, {type: Guide, code: A00-03}]}
@@ -49,10 +49,10 @@ semaines:
   - {n: 2, date: "2026-11-14", titre: "L'art du prompt", cycle: 1, items: [{type: Séance en direct, code: M02-S1}, {type: En autonomie, code: M02-S2}]}
   - {n: 3, date: "2026-11-22", titre: "Première page web", cycle: 1, note: "Exceptionnellement le dimanche, 17 h 00 à 18 h 30", items: [{type: Séance en direct, code: M05-S1}, {type: En autonomie, code: M03-S1}]}
   - {n: 4, date: "2026-11-29", titre: "Démo Day J1", cycle: 1, jalon: J1, note: "Exceptionnellement le dimanche, 17 h 00 à 18 h 30", items: [{type: En autonomie, code: M02-S3}, {type: En autonomie, code: M03-S2}, {type: Guide, code: A00-07}]}
-  - {n: 5, date: "2026-12-05", titre: "Les projets Claude", cycle: 2, items: [{type: Séance en direct, code: M04-S1}, {type: En autonomie, code: M04-S2}]}
-  - {n: 6, date: "2026-12-12", titre: "Flyer et site de plusieurs pages", cycle: 2, items: [{type: Séance en direct, code: M06-S1}, {type: En autonomie, code: M05-S2}, {type: En autonomie, code: M08-S1}]}
-  - {n: 7, date: "2026-12-19", titre: "Publier sur son domaine", cycle: 2, items: [{type: Séance en direct, code: M05-S3}, {type: En autonomie, code: M07-S1}]}
-  - {n: 8, date: "2027-01-09", titre: "Démo Day J2", cycle: 2, jalon: J2, items: [{type: En autonomie, code: M05-S4}]}
+  - {n: 5, date: "2026-12-13", titre: "Les projets Claude", cycle: 2, items: [{type: Séance en direct, code: M04-S1}]}
+  - {n: 6, date: "2026-12-20", titre: "Flyer et projet configuré", cycle: 2, items: [{type: Séance en direct, code: M06-S1}, {type: En autonomie, code: M04-S2}]}
+  - {n: 7, date: "2027-01-10", titre: "Publier sur son domaine", cycle: 2, items: [{type: Séance en direct, code: M05-S3}, {type: En autonomie, code: M07-S1}]}
+  - {n: 8, date: "2027-01-17", titre: "Démo Day J2", cycle: 2, jalon: J2, items: [{type: En autonomie, code: M05-S4}]}
   - {n: 9, date: "2027-01-16", titre: "Recherche et marché", cycle: 3, items: [{type: Séance en direct, code: M10-S1}, {type: En autonomie, code: M10-S2}]}
   - {n: 10, date: "2027-01-23", titre: "Catalogue de services et choix du profil", cycle: 3, note: "Séance de votre profil", items: [{type: Séance en direct, code: M16-S1}]}
   - {n: 11, date: "2027-01-30", titre: "Clinique par profil", cycle: 3, note: "Séance de votre profil", items: []}
